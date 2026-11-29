@@ -20,4 +20,9 @@ JSCI Carton Sticker Generator ONE is a Windows desktop app for garment packing t
 
 Item and order IDs can appear as Code 39 barcodes. The app uses Python and Tkinter for the editor, SQLite for saved orders, and ReportLab for PDF export.
 
-This repository is a public project showcase. The full application is private.
+## Demo source code
+
+These selected examples come from the desktop app. The full application, dependency files, and build configuration are private.
+
+- [Sticker editor](demo%20source%20code/editor/ui.py) builds the Boys and Girls forms, reads the size and packing fields, and refreshes the preview as the operator types.
+- [PDF and preview rendering](demo%20source%20code/rendering/pdf_generator.py) uses the same page drawing code for the on-screen preview and the printable PDF, including barcode placement and carton details.
