@@ -1,6 +1,6 @@
-# JSCI Carton Sticker Generator ONE
+# JSCI Carton Sticker Generator
 
-JSCI Carton Sticker Generator ONE is a Windows desktop app for garment packing teams. It turns order, item, size, and carton details into barcode labels for printing.
+JSCI Carton Sticker Generator is a Windows desktop app for garment packing teams. It turns order, item, size, and carton details into barcode labels for printing.
 
 ## Sticker editor
 
